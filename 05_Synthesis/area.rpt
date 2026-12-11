@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : area
+Design : aes_top
+Version: W-2024.09-SP1
+Date   : Wed Nov 25 17:08:00 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /home/lab/AES_Project/lib/saed32rvt_tt0p78vn40c.db)
+
+Number of ports:                         1993
+Number of nets:                         16745
+Number of cells:                        14857
+Number of combinational cells:          14461
+Number of sequential cells:               389
+Number of macros/black boxes:               0
+Number of buf/inv:                       1727
+Number of references:                      22
+
+Combinational area:              30121.401294
+Buf/Inv area:                     2268.489362
+Noncombinational area:            2575.495379
+Macro/Black Box area:                0.000000
+Net Interconnect area:           10491.169263
+
+Total cell area:                 32696.896674
+Total area:                      43188.065936
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  -------------
+aes_top                           32696.8967    100.0   2503.5726  2575.4954  0.0000  aes_top
+u_final                           11569.6516     35.4    422.8956     0.0000  0.0000  final_round
+u_final/u_sb                      11146.7559     34.1  11146.7559     0.0000  0.0000  sub_bytes_0
+u_kexp                             3270.0709     10.0    469.4040     0.0000  0.0000  key_expansion
+u_kexp/u_sub                       2800.6669      8.6   2800.6669     0.0000  0.0000  sub_word
+u_round                           12778.1063     39.1   1528.1678     0.0000  0.0000  aes_round
+u_round/u_sb                      11249.9384     34.4  11249.9384     0.0000  0.0000  sub_bytes_1
+--------------------------------  ----------  -------  ----------  ---------  ------  -------------
+Total                                                  30121.4013  2575.4954  0.0000
+
+1

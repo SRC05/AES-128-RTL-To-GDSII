@@ -1,0 +1,284 @@
+ 
+****************************************
+Report : reference
+Design : aes_top
+Version: W-2024.09-SP1
+Date   : Wed Nov 25 17:08:18 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.033152       4      8.132608  
+AND3X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.287296       1      2.287296  
+AND3X2_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       1      2.541440  
+AO21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       1      2.541440  
+AO22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     135    343.094401  
+AO222X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.303872     128    422.895630  
+AOI22X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728     123    375.116534  
+AOI222X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.812160       1      3.812160  
+DFFSSRX1_RVT       saed32rvt_tt0p78vn40c
+                                  7.116032       1      7.116032  n
+DFFX1_RVT          saed32rvt_tt0p78vn40c
+                                  6.607744     379   2504.335058  n
+DFFX2_RVT          saed32rvt_tt0p78vn40c
+                                  7.116032       9     64.044289  n
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720     291    369.779521  
+NAND2X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.524864     129    196.707451  
+NAND3X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.779008     128    227.713028  
+NAND4X0_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152       2      4.066304  
+NBUFFX2_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152      41     83.359236  
+NOR3X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.795584       1      2.795584  
+OA222X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.303872       1      3.303872  
+OAI221X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.558016     128    455.426056  
+aes_round                     12778.106268       1  12778.106268  h
+final_round                   11569.651580       1  11569.651580  h
+key_expansion                  3270.070884       1   3270.070884  h
+-----------------------------------------------------------------------------
+Total 22 references                                 32696.896674
+
+****************************************
+Design: aes_round 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AO22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      30     76.243200  
+AO22X2_RVT         saed32rvt_tt0p78vn40c
+                                  2.795584       3      8.386752  
+FADDX1_RVT         saed32rvt_tt0p78vn40c
+                                  4.828736     208   1004.377052  r
+HADDX1_RVT         saed32rvt_tt0p78vn40c
+                                  3.303872     107    353.514316  r
+HADDX2_RVT         saed32rvt_tt0p78vn40c
+                                  3.812160       4     15.248640  r
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720      49     62.265280  
+NBUFFX2_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152       4      8.132608  
+sub_bytes_1                   11249.938419       1  11249.938419  h
+-----------------------------------------------------------------------------
+Total 8 references                                  12778.106268
+
+****************************************
+Design: sub_bytes_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.033152     485    986.078770  
+AND3X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.287296     312    713.636370  
+AND4X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     574   1458.786566  
+AO21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       8     20.331520  
+AO22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      94    238.895361  
+AO221X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728     201    612.995311  
+AO222X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.303872      15     49.558082  
+AOI21X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728       3      9.149184  
+AOI22X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728      10     30.497279  
+AOI221X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.558016       2      7.116032  
+AOI222X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.812160      11     41.933760  
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720     570    724.310403  
+MUX41X1_RVT        saed32rvt_tt0p78vn40c
+                                  5.591168       4     22.364672  
+NAND2X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.524864    1408   2147.008453  
+NAND3X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.779008     454    807.669646  
+NAND4X0_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152     996   2025.019495  
+NBUFFX2_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152      52    105.723909  
+NOR2X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       6     15.248640  
+NOR3X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.795584      38    106.232191  
+NOR4X0_RVT         saed32rvt_tt0p78vn40c
+                                  3.049728     141    430.011636  
+OA21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     119    302.431361  
+OA22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      63    160.110721  
+OA221X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728      14     42.696191  
+OR2X1_RVT          saed32rvt_tt0p78vn40c
+                                  2.033152      16     32.530434  
+OR3X1_RVT          saed32rvt_tt0p78vn40c
+                                  2.541440      53    134.696321  
+OR4X1_RVT          saed32rvt_tt0p78vn40c
+                                  3.558016       7     24.906112  
+-----------------------------------------------------------------------------
+Total 26 references                                 11249.938419
+
+****************************************
+Design: final_round 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+HADDX1_RVT         saed32rvt_tt0p78vn40c
+                                  3.303872     128    422.895630  r
+sub_bytes_0                   11146.755950       1  11146.755950  h
+-----------------------------------------------------------------------------
+Total 2 references                                  11569.651580
+
+****************************************
+Design: sub_bytes_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.033152     485    986.078770  
+AND3X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.287296     312    713.636370  
+AND4X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     574   1458.786566  
+AO21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       8     20.331520  
+AO22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      94    238.895361  
+AO221X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728     201    612.995311  
+AO222X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.303872      15     49.558082  
+AOI21X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728       3      9.149184  
+AOI22X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728      10     30.497279  
+AOI221X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.558016       2      7.116032  
+AOI222X1_RVT       saed32rvt_tt0p78vn40c
+                                  3.812160      11     41.933760  
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720     572    726.851843  
+MUX41X1_RVT        saed32rvt_tt0p78vn40c
+                                  5.591168       4     22.364672  
+NAND2X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.524864    1408   2147.008453  
+NAND3X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.779008     454    807.669646  
+NAND4X0_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152     996   2025.019495  
+NOR2X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       6     15.248640  
+NOR3X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.795584      38    106.232191  
+NOR4X0_RVT         saed32rvt_tt0p78vn40c
+                                  3.049728     141    430.011636  
+OA21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     119    302.431361  
+OA22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      63    160.110721  
+OA221X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728      14     42.696191  
+OR2X1_RVT          saed32rvt_tt0p78vn40c
+                                  2.033152      16     32.530434  
+OR3X1_RVT          saed32rvt_tt0p78vn40c
+                                  2.541440      53    134.696321  
+OR4X1_RVT          saed32rvt_tt0p78vn40c
+                                  3.558016       7     24.906112  
+-----------------------------------------------------------------------------
+Total 25 references                                 11146.755950
+
+****************************************
+Design: key_expansion 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND3X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.287296       1      2.287296  
+AND4X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       2      5.082880  
+FADDX1_RVT         saed32rvt_tt0p78vn40c
+                                  4.828736       8     38.629887  r
+HADDX1_RVT         saed32rvt_tt0p78vn40c
+                                  3.303872     120    396.464653  r
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720       4      5.082880  
+NAND2X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.524864       4      6.099456  
+NAND3X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.779008       2      3.558016  
+NAND4X0_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152       6     12.198913  
+sub_word                       2800.666904       1   2800.666904  h
+-----------------------------------------------------------------------------
+Total 9 references                                   3270.070884
+
+****************************************
+Design: sub_word 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.033152      88    178.917385  
+AND3X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.287296      92    210.431237  
+AND4X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440     160    406.630402  
+AO21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       4     10.165760  
+AO22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      28     71.160320  
+AO221X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.049728      60    182.983675  
+AO222X1_RVT        saed32rvt_tt0p78vn40c
+                                  3.303872       4     13.215488  
+INVX0_RVT          saed32rvt_tt0p78vn40c
+                                  1.270720     144    182.983681  
+NAND2X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.524864     348    530.652658  
+NAND3X0_RVT        saed32rvt_tt0p78vn40c
+                                  1.779008     124    220.596996  
+NAND4X0_RVT        saed32rvt_tt0p78vn40c
+                                  2.033152     244    496.089113  
+NOR2X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440       8     20.331520  
+NOR3X0_RVT         saed32rvt_tt0p78vn40c
+                                  2.795584       8     22.364672  
+NOR4X0_RVT         saed32rvt_tt0p78vn40c
+                                  3.049728      40    121.989117  
+OA21X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      36     91.491840  
+OA22X1_RVT         saed32rvt_tt0p78vn40c
+                                  2.541440      12     30.497280  
+OR3X1_RVT          saed32rvt_tt0p78vn40c
+                                  2.541440       4     10.165760  
+-----------------------------------------------------------------------------
+Total 17 references                                  2800.666904
+1

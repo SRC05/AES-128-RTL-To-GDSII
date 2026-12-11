@@ -1,0 +1,640 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : aes_top
+Version: W-2024.09-SP1
+Date   : Wed Nov 25 17:08:06 2026
+****************************************
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: round_key_reg[18]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[27]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[18]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[18]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[18] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[26] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U1058/Y (INVX0_RVT)         0.09       0.32 f
+  u_kexp/u_sub/U1064/Y (AND2X1_RVT)        0.12       0.44 f
+  u_kexp/u_sub/U1065/Y (NAND2X0_RVT)       0.10       0.54 r
+  u_kexp/u_sub/U1066/Y (INVX0_RVT)         0.09       0.63 f
+  u_kexp/u_sub/U1132/Y (NAND2X0_RVT)       0.17       0.80 r
+  u_kexp/u_sub/U1157/Y (AND4X1_RVT)        0.20       1.00 r
+  u_kexp/u_sub/U1195/Y (NAND4X0_RVT)       0.09       1.08 f
+  u_kexp/u_sub/U1196/Y (NOR4X0_RVT)        0.18       1.26 r
+  u_kexp/u_sub/U1197/Y (NAND2X0_RVT)       0.06       1.33 f
+  u_kexp/u_sub/U1306/Y (NOR4X0_RVT)        0.21       1.54 r
+  u_kexp/u_sub/U1308/Y (NAND4X0_RVT)       0.08       1.62 f
+  u_kexp/u_sub/U1318/Y (AO22X1_RVT)        0.15       1.77 f
+  u_kexp/u_sub/U1319/Y (AO221X1_RVT)       0.10       1.87 f
+  u_kexp/u_sub/U1320/Y (AO221X1_RVT)       0.11       1.98 f
+  u_kexp/u_sub/y[27] (sub_word)            0.00       1.98 f
+  u_kexp/U132/S (FADDX1_RVT)               0.29       2.27 r
+  u_kexp/U133/SO (HADDX1_RVT)              0.20       2.47 f
+  u_kexp/U134/SO (HADDX1_RVT)              0.21       2.69 r
+  u_kexp/U135/SO (HADDX1_RVT)              0.19       2.87 f
+  u_kexp/key_out[27] (key_expansion)       0.00       2.87 f
+  u_round/round_key[27] (aes_round)        0.00       2.87 f
+  u_round/U310/S (FADDX1_RVT)              0.25       3.13 r
+  u_round/U311/S (FADDX1_RVT)              0.21       3.34 f
+  u_round/state_out[27] (aes_round)        0.00       3.34 f
+  U1198/Y (NAND2X0_RVT)                    0.07       3.41 r
+  U1199/Y (NAND3X0_RVT)                    0.08       3.50 f
+  state_reg[27]/D (DFFX1_RVT)              0.01       3.51 f
+  data arrival time                                   3.51
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[27]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.51
+  -----------------------------------------------------------
+  slack (MET)                                         6.39
+
+
+  Startpoint: round_key_reg[26]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[26]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[26]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[26] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[2] (sub_word)             0.00       0.23 r
+  u_kexp/u_sub/U5/Y (INVX0_RVT)            0.09       0.32 f
+  u_kexp/u_sub/U11/Y (AND2X1_RVT)          0.12       0.44 f
+  u_kexp/u_sub/U12/Y (NAND2X0_RVT)         0.10       0.54 r
+  u_kexp/u_sub/U13/Y (INVX0_RVT)           0.09       0.63 f
+  u_kexp/u_sub/U79/Y (NAND2X0_RVT)         0.17       0.80 r
+  u_kexp/u_sub/U104/Y (AND4X1_RVT)         0.20       1.00 r
+  u_kexp/u_sub/U142/Y (NAND4X0_RVT)        0.09       1.08 f
+  u_kexp/u_sub/U143/Y (NOR4X0_RVT)         0.18       1.26 r
+  u_kexp/u_sub/U144/Y (NAND2X0_RVT)        0.06       1.33 f
+  u_kexp/u_sub/U253/Y (NOR4X0_RVT)         0.21       1.54 r
+  u_kexp/u_sub/U255/Y (NAND4X0_RVT)        0.08       1.62 f
+  u_kexp/u_sub/U265/Y (AO22X1_RVT)         0.15       1.77 f
+  u_kexp/u_sub/U266/Y (AO221X1_RVT)        0.10       1.87 f
+  u_kexp/u_sub/U267/Y (AO221X1_RVT)        0.11       1.97 f
+  u_kexp/u_sub/y[3] (sub_word)             0.00       1.97 f
+  u_kexp/U84/SO (HADDX1_RVT)               0.20       2.17 r
+  u_kexp/U85/SO (HADDX1_RVT)               0.21       2.38 f
+  u_kexp/U86/SO (HADDX1_RVT)               0.22       2.60 r
+  u_kexp/U87/SO (HADDX1_RVT)               0.19       2.80 f
+  u_kexp/key_out[3] (key_expansion)        0.00       2.80 f
+  u_round/round_key[3] (aes_round)         0.00       2.80 f
+  u_round/U176/S (FADDX1_RVT)              0.28       3.08 r
+  u_round/U177/S (FADDX1_RVT)              0.21       3.29 f
+  u_round/state_out[3] (aes_round)         0.00       3.29 f
+  U1343/Y (NAND2X0_RVT)                    0.07       3.36 r
+  U1344/Y (NAND3X0_RVT)                    0.08       3.44 f
+  state_reg[3]/D (DFFX1_RVT)               0.01       3.46 f
+  data arrival time                                   3.46
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[3]/CLK (DFFX1_RVT)             0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.46
+  -----------------------------------------------------------
+  slack (MET)                                         6.44
+
+
+  Startpoint: round_key_reg[10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[19]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[10]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[10]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[10] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[18] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U707/Y (INVX0_RVT)          0.09       0.32 f
+  u_kexp/u_sub/U713/Y (AND2X1_RVT)         0.12       0.44 f
+  u_kexp/u_sub/U714/Y (NAND2X0_RVT)        0.10       0.54 r
+  u_kexp/u_sub/U715/Y (INVX0_RVT)          0.09       0.63 f
+  u_kexp/u_sub/U781/Y (NAND2X0_RVT)        0.17       0.80 r
+  u_kexp/u_sub/U806/Y (AND4X1_RVT)         0.20       1.00 r
+  u_kexp/u_sub/U844/Y (NAND4X0_RVT)        0.09       1.08 f
+  u_kexp/u_sub/U845/Y (NOR4X0_RVT)         0.18       1.26 r
+  u_kexp/u_sub/U846/Y (NAND2X0_RVT)        0.06       1.33 f
+  u_kexp/u_sub/U955/Y (NOR4X0_RVT)         0.21       1.54 r
+  u_kexp/u_sub/U957/Y (NAND4X0_RVT)        0.08       1.62 f
+  u_kexp/u_sub/U967/Y (AO22X1_RVT)         0.15       1.77 f
+  u_kexp/u_sub/U968/Y (AO221X1_RVT)        0.10       1.87 f
+  u_kexp/u_sub/U969/Y (AO221X1_RVT)        0.11       1.97 f
+  u_kexp/u_sub/y[19] (sub_word)            0.00       1.97 f
+  u_kexp/U60/SO (HADDX1_RVT)               0.20       2.17 r
+  u_kexp/U61/SO (HADDX1_RVT)               0.21       2.38 f
+  u_kexp/U62/SO (HADDX1_RVT)               0.22       2.60 r
+  u_kexp/U63/SO (HADDX1_RVT)               0.19       2.80 f
+  u_kexp/key_out[19] (key_expansion)       0.00       2.80 f
+  u_round/round_key[19] (aes_round)        0.00       2.80 f
+  u_round/U277/S (FADDX1_RVT)              0.26       3.06 r
+  u_round/U278/S (FADDX1_RVT)              0.21       3.27 f
+  u_round/state_out[19] (aes_round)        0.00       3.27 f
+  U1247/Y (NAND2X0_RVT)                    0.07       3.34 r
+  U1248/Y (NAND3X0_RVT)                    0.08       3.43 f
+  state_reg[19]/D (DFFX1_RVT)              0.01       3.44 f
+  data arrival time                                   3.44
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[19]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.44
+  -----------------------------------------------------------
+  slack (MET)                                         6.46
+
+
+  Startpoint: round_key_reg[18]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[26]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[18]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[18]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[18] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[26] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U1058/Y (INVX0_RVT)         0.09       0.32 f
+  u_kexp/u_sub/U1064/Y (AND2X1_RVT)        0.12       0.44 f
+  u_kexp/u_sub/U1069/Y (NAND2X0_RVT)       0.11       0.55 r
+  u_kexp/u_sub/U1070/Y (INVX0_RVT)         0.11       0.66 f
+  u_kexp/u_sub/U1121/Y (NAND2X0_RVT)       0.17       0.83 r
+  u_kexp/u_sub/U1171/Y (NAND4X0_RVT)       0.15       0.98 f
+  u_kexp/u_sub/U1180/Y (NOR4X0_RVT)        0.27       1.24 r
+  u_kexp/u_sub/U1291/Y (INVX0_RVT)         0.04       1.29 f
+  u_kexp/u_sub/U1292/Y (NOR4X0_RVT)        0.19       1.48 r
+  u_kexp/u_sub/U1293/Y (NAND4X0_RVT)       0.08       1.56 f
+  u_kexp/u_sub/U1294/Y (AO22X1_RVT)        0.11       1.68 f
+  u_kexp/u_sub/U1295/Y (AO221X1_RVT)       0.10       1.77 f
+  u_kexp/u_sub/U1296/Y (AO221X1_RVT)       0.11       1.89 f
+  u_kexp/u_sub/y[26] (sub_word)            0.00       1.89 f
+  u_kexp/U138/S (FADDX1_RVT)               0.29       2.18 r
+  u_kexp/U139/SO (HADDX1_RVT)              0.20       2.38 f
+  u_kexp/U140/SO (HADDX1_RVT)              0.21       2.59 r
+  u_kexp/U141/SO (HADDX1_RVT)              0.19       2.78 f
+  u_kexp/key_out[26] (key_expansion)       0.00       2.78 f
+  u_round/round_key[26] (aes_round)        0.00       2.78 f
+  u_round/U57/S (FADDX1_RVT)               0.26       3.05 r
+  u_round/U58/S (FADDX1_RVT)               0.21       3.26 f
+  u_round/state_out[26] (aes_round)        0.00       3.26 f
+  U1204/Y (NAND2X0_RVT)                    0.07       3.33 r
+  U1205/Y (NAND3X0_RVT)                    0.08       3.42 f
+  state_reg[26]/D (DFFX1_RVT)              0.01       3.43 f
+  data arrival time                                   3.43
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[26]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.43
+  -----------------------------------------------------------
+  slack (MET)                                         6.47
+
+
+  Startpoint: round_key_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[11]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[2]/CLK (DFFX1_RVT)         0.00       0.00 r
+  round_key_reg[2]/Q (DFFX1_RVT)           0.23       0.23 r
+  u_kexp/key_in[2] (key_expansion)         0.00       0.23 r
+  u_kexp/u_sub/w[10] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U356/Y (INVX0_RVT)          0.09       0.32 f
+  u_kexp/u_sub/U362/Y (AND2X1_RVT)         0.12       0.44 f
+  u_kexp/u_sub/U363/Y (NAND2X0_RVT)        0.10       0.54 r
+  u_kexp/u_sub/U364/Y (INVX0_RVT)          0.09       0.63 f
+  u_kexp/u_sub/U430/Y (NAND2X0_RVT)        0.17       0.80 r
+  u_kexp/u_sub/U455/Y (AND4X1_RVT)         0.20       1.00 r
+  u_kexp/u_sub/U493/Y (NAND4X0_RVT)        0.09       1.08 f
+  u_kexp/u_sub/U494/Y (NOR4X0_RVT)         0.18       1.26 r
+  u_kexp/u_sub/U495/Y (NAND2X0_RVT)        0.06       1.33 f
+  u_kexp/u_sub/U604/Y (NOR4X0_RVT)         0.21       1.54 r
+  u_kexp/u_sub/U606/Y (NAND4X0_RVT)        0.08       1.62 f
+  u_kexp/u_sub/U616/Y (AO22X1_RVT)         0.15       1.77 f
+  u_kexp/u_sub/U617/Y (AO221X1_RVT)        0.10       1.87 f
+  u_kexp/u_sub/U618/Y (AO221X1_RVT)        0.11       1.97 f
+  u_kexp/u_sub/y[11] (sub_word)            0.00       1.97 f
+  u_kexp/U28/SO (HADDX1_RVT)               0.20       2.17 r
+  u_kexp/U29/SO (HADDX1_RVT)               0.20       2.37 f
+  u_kexp/U30/SO (HADDX1_RVT)               0.21       2.59 r
+  u_kexp/U31/SO (HADDX1_RVT)               0.19       2.78 f
+  u_kexp/key_out[11] (key_expansion)       0.00       2.78 f
+  u_round/round_key[11] (aes_round)        0.00       2.78 f
+  u_round/U285/S (FADDX1_RVT)              0.25       3.03 r
+  u_round/U286/S (FADDX1_RVT)              0.21       3.24 f
+  u_round/state_out[11] (aes_round)        0.00       3.24 f
+  U1295/Y (NAND2X0_RVT)                    0.07       3.32 r
+  U1296/Y (NAND3X0_RVT)                    0.08       3.40 f
+  state_reg[11]/D (DFFX1_RVT)              0.01       3.41 f
+  data arrival time                                   3.41
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[11]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.41
+  -----------------------------------------------------------
+  slack (MET)                                         6.49
+
+
+  Startpoint: round_key_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[10]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[2]/CLK (DFFX1_RVT)         0.00       0.00 r
+  round_key_reg[2]/Q (DFFX1_RVT)           0.23       0.23 r
+  u_kexp/key_in[2] (key_expansion)         0.00       0.23 r
+  u_kexp/u_sub/w[10] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U356/Y (INVX0_RVT)          0.09       0.32 f
+  u_kexp/u_sub/U362/Y (AND2X1_RVT)         0.12       0.44 f
+  u_kexp/u_sub/U367/Y (NAND2X0_RVT)        0.11       0.55 r
+  u_kexp/u_sub/U368/Y (INVX0_RVT)          0.11       0.66 f
+  u_kexp/u_sub/U419/Y (NAND2X0_RVT)        0.17       0.83 r
+  u_kexp/u_sub/U469/Y (NAND4X0_RVT)        0.15       0.98 f
+  u_kexp/u_sub/U478/Y (NOR4X0_RVT)         0.27       1.24 r
+  u_kexp/u_sub/U589/Y (INVX0_RVT)          0.04       1.29 f
+  u_kexp/u_sub/U590/Y (NOR4X0_RVT)         0.19       1.48 r
+  u_kexp/u_sub/U591/Y (NAND4X0_RVT)        0.08       1.56 f
+  u_kexp/u_sub/U592/Y (AO22X1_RVT)         0.11       1.68 f
+  u_kexp/u_sub/U593/Y (AO221X1_RVT)        0.10       1.77 f
+  u_kexp/u_sub/U594/Y (AO221X1_RVT)        0.11       1.88 f
+  u_kexp/u_sub/y[10] (sub_word)            0.00       1.88 f
+  u_kexp/U24/SO (HADDX1_RVT)               0.20       2.08 r
+  u_kexp/U25/SO (HADDX1_RVT)               0.20       2.28 f
+  u_kexp/U26/SO (HADDX1_RVT)               0.21       2.50 r
+  u_kexp/U27/SO (HADDX1_RVT)               0.19       2.69 f
+  u_kexp/key_out[10] (key_expansion)       0.00       2.69 f
+  u_round/round_key[10] (aes_round)        0.00       2.69 f
+  u_round/U48/S (FADDX1_RVT)               0.28       2.97 r
+  u_round/U49/S (FADDX1_RVT)               0.21       3.18 f
+  u_round/state_out[10] (aes_round)        0.00       3.18 f
+  U1301/Y (NAND2X0_RVT)                    0.07       3.25 r
+  U1302/Y (NAND3X0_RVT)                    0.08       3.34 f
+  state_reg[10]/D (DFFX2_RVT)              0.01       3.35 f
+  data arrival time                                   3.35
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[10]/CLK (DFFX2_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.35
+  -----------------------------------------------------------
+  slack (MET)                                         6.55
+
+
+  Startpoint: round_key_reg[18]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[59]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[18]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[18]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[18] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[26] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U1058/Y (INVX0_RVT)         0.09       0.32 f
+  u_kexp/u_sub/U1064/Y (AND2X1_RVT)        0.12       0.44 f
+  u_kexp/u_sub/U1065/Y (NAND2X0_RVT)       0.10       0.54 r
+  u_kexp/u_sub/U1066/Y (INVX0_RVT)         0.09       0.63 f
+  u_kexp/u_sub/U1132/Y (NAND2X0_RVT)       0.17       0.80 r
+  u_kexp/u_sub/U1157/Y (AND4X1_RVT)        0.20       1.00 r
+  u_kexp/u_sub/U1195/Y (NAND4X0_RVT)       0.09       1.08 f
+  u_kexp/u_sub/U1196/Y (NOR4X0_RVT)        0.18       1.26 r
+  u_kexp/u_sub/U1197/Y (NAND2X0_RVT)       0.06       1.33 f
+  u_kexp/u_sub/U1306/Y (NOR4X0_RVT)        0.21       1.54 r
+  u_kexp/u_sub/U1308/Y (NAND4X0_RVT)       0.08       1.62 f
+  u_kexp/u_sub/U1318/Y (AO22X1_RVT)        0.15       1.77 f
+  u_kexp/u_sub/U1319/Y (AO221X1_RVT)       0.10       1.87 f
+  u_kexp/u_sub/U1320/Y (AO221X1_RVT)       0.11       1.98 f
+  u_kexp/u_sub/y[27] (sub_word)            0.00       1.98 f
+  u_kexp/U132/S (FADDX1_RVT)               0.29       2.27 r
+  u_kexp/U133/SO (HADDX1_RVT)              0.20       2.47 f
+  u_kexp/U134/SO (HADDX1_RVT)              0.21       2.69 r
+  u_kexp/key_out[59] (key_expansion)       0.00       2.69 r
+  u_round/round_key[59] (aes_round)        0.00       2.69 r
+  u_round/U370/S (FADDX1_RVT)              0.24       2.93 f
+  u_round/U371/S (FADDX1_RVT)              0.23       3.16 r
+  u_round/state_out[59] (aes_round)        0.00       3.16 r
+  U998/Y (NAND2X0_RVT)                     0.06       3.21 f
+  U999/Y (NAND3X0_RVT)                     0.08       3.29 r
+  state_reg[59]/D (DFFX1_RVT)              0.01       3.31 r
+  data arrival time                                   3.31
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[59]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.09       9.91
+  data required time                                  9.91
+  -----------------------------------------------------------
+  data required time                                  9.91
+  data arrival time                                  -3.31
+  -----------------------------------------------------------
+  slack (MET)                                         6.60
+
+
+  Startpoint: round_key_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[2]/CLK (DFFX1_RVT)         0.00       0.00 r
+  round_key_reg[2]/Q (DFFX1_RVT)           0.23       0.23 r
+  u_kexp/key_in[2] (key_expansion)         0.00       0.23 r
+  u_kexp/u_sub/w[10] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U356/Y (INVX0_RVT)          0.09       0.32 f
+  u_kexp/u_sub/U362/Y (AND2X1_RVT)         0.12       0.44 f
+  u_kexp/u_sub/U363/Y (NAND2X0_RVT)        0.10       0.54 r
+  u_kexp/u_sub/U364/Y (INVX0_RVT)          0.09       0.63 f
+  u_kexp/u_sub/U430/Y (NAND2X0_RVT)        0.17       0.80 r
+  u_kexp/u_sub/U455/Y (AND4X1_RVT)         0.20       1.00 r
+  u_kexp/u_sub/U493/Y (NAND4X0_RVT)        0.09       1.08 f
+  u_kexp/u_sub/U494/Y (NOR4X0_RVT)         0.18       1.26 r
+  u_kexp/u_sub/U495/Y (NAND2X0_RVT)        0.06       1.33 f
+  u_kexp/u_sub/U500/Y (NOR4X0_RVT)         0.21       1.54 r
+  u_kexp/u_sub/U501/Y (NAND3X0_RVT)        0.06       1.60 f
+  u_kexp/u_sub/U502/Y (AO22X1_RVT)         0.12       1.72 f
+  u_kexp/u_sub/U503/Y (AO221X1_RVT)        0.10       1.82 f
+  u_kexp/u_sub/U504/Y (AO221X1_RVT)        0.11       1.92 f
+  u_kexp/u_sub/y[8] (sub_word)             0.00       1.92 f
+  u_kexp/U112/SO (HADDX1_RVT)              0.20       2.12 r
+  u_kexp/U113/SO (HADDX1_RVT)              0.20       2.32 f
+  u_kexp/U114/SO (HADDX1_RVT)              0.21       2.54 r
+  u_kexp/U115/SO (HADDX1_RVT)              0.19       2.73 f
+  u_kexp/key_out[8] (key_expansion)        0.00       2.73 f
+  u_round/round_key[8] (aes_round)         0.00       2.73 f
+  u_round/U281/S (FADDX1_RVT)              0.25       2.98 r
+  u_round/U282/SO (HADDX1_RVT)             0.15       3.13 f
+  u_round/state_out[8] (aes_round)         0.00       3.13 f
+  U1313/Y (NAND2X0_RVT)                    0.07       3.19 r
+  U1314/Y (NAND3X0_RVT)                    0.08       3.27 f
+  state_reg[8]/D (DFFX1_RVT)               0.01       3.29 f
+  data arrival time                                   3.29
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[8]/CLK (DFFX1_RVT)             0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.29
+  -----------------------------------------------------------
+  slack (MET)                                         6.61
+
+
+  Startpoint: round_key_reg[20]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[20]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[20]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[20] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[28] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U1079/Y (INVX0_RVT)         0.13       0.36 f
+  u_kexp/u_sub/U1119/Y (NAND3X0_RVT)       0.13       0.49 r
+  u_kexp/u_sub/U1120/Y (INVX0_RVT)         0.09       0.57 f
+  u_kexp/u_sub/U1160/Y (NAND2X0_RVT)       0.15       0.73 r
+  u_kexp/u_sub/U1211/Y (AND3X1_RVT)        0.13       0.86 r
+  u_kexp/u_sub/U1212/Y (AND3X1_RVT)        0.11       0.97 r
+  u_kexp/u_sub/U1251/Y (NAND4X0_RVT)       0.11       1.07 f
+  u_kexp/u_sub/U1334/Y (INVX0_RVT)         0.08       1.15 r
+  u_kexp/u_sub/U1335/Y (AND4X1_RVT)        0.13       1.28 r
+  u_kexp/u_sub/U1336/Y (NAND4X0_RVT)       0.10       1.38 f
+  u_kexp/u_sub/U1341/Y (AO22X1_RVT)        0.14       1.52 f
+  u_kexp/u_sub/U1342/Y (AO221X1_RVT)       0.10       1.62 f
+  u_kexp/u_sub/U1343/Y (AO221X1_RVT)       0.11       1.74 f
+  u_kexp/u_sub/y[28] (sub_word)            0.00       1.74 f
+  u_kexp/U126/S (FADDX1_RVT)               0.29       2.03 r
+  u_kexp/U127/SO (HADDX1_RVT)              0.20       2.23 f
+  u_kexp/U128/SO (HADDX1_RVT)              0.21       2.44 r
+  u_kexp/U129/SO (HADDX1_RVT)              0.19       2.63 f
+  u_kexp/key_out[28] (key_expansion)       0.00       2.63 f
+  u_round/round_key[28] (aes_round)        0.00       2.63 f
+  u_round/U314/S (FADDX1_RVT)              0.26       2.89 r
+  u_round/U315/S (FADDX1_RVT)              0.21       3.11 f
+  u_round/state_out[28] (aes_round)        0.00       3.11 f
+  U1192/Y (NAND2X0_RVT)                    0.08       3.18 r
+  U1193/Y (NAND3X0_RVT)                    0.08       3.26 f
+  state_reg[28]/D (DFFX1_RVT)              0.01       3.28 f
+  data arrival time                                   3.28
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[28]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.28
+  -----------------------------------------------------------
+  slack (MET)                                         6.62
+
+
+  Startpoint: round_key_reg[10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: state_reg[18]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  aes_top            35000                 saed32rvt_tt0p78vn40c
+  sub_word           8000                  saed32rvt_tt0p78vn40c
+  key_expansion      8000                  saed32rvt_tt0p78vn40c
+  aes_round          16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  round_key_reg[10]/CLK (DFFX1_RVT)        0.00       0.00 r
+  round_key_reg[10]/Q (DFFX1_RVT)          0.23       0.23 r
+  u_kexp/key_in[10] (key_expansion)        0.00       0.23 r
+  u_kexp/u_sub/w[18] (sub_word)            0.00       0.23 r
+  u_kexp/u_sub/U707/Y (INVX0_RVT)          0.09       0.32 f
+  u_kexp/u_sub/U713/Y (AND2X1_RVT)         0.12       0.44 f
+  u_kexp/u_sub/U718/Y (NAND2X0_RVT)        0.11       0.55 r
+  u_kexp/u_sub/U719/Y (INVX0_RVT)          0.11       0.66 f
+  u_kexp/u_sub/U770/Y (NAND2X0_RVT)        0.17       0.83 r
+  u_kexp/u_sub/U820/Y (NAND4X0_RVT)        0.15       0.98 f
+  u_kexp/u_sub/U829/Y (NOR4X0_RVT)         0.27       1.24 r
+  u_kexp/u_sub/U940/Y (INVX0_RVT)          0.04       1.29 f
+  u_kexp/u_sub/U941/Y (NOR4X0_RVT)         0.19       1.48 r
+  u_kexp/u_sub/U942/Y (NAND4X0_RVT)        0.08       1.56 f
+  u_kexp/u_sub/U943/Y (AO22X1_RVT)         0.11       1.68 f
+  u_kexp/u_sub/U944/Y (AO221X1_RVT)        0.10       1.77 f
+  u_kexp/u_sub/U945/Y (AO221X1_RVT)        0.11       1.88 f
+  u_kexp/u_sub/y[18] (sub_word)            0.00       1.88 f
+  u_kexp/U56/SO (HADDX1_RVT)               0.20       2.08 r
+  u_kexp/U57/SO (HADDX1_RVT)               0.21       2.29 f
+  u_kexp/U58/SO (HADDX1_RVT)               0.22       2.51 r
+  u_kexp/U59/SO (HADDX1_RVT)               0.19       2.70 f
+  u_kexp/key_out[18] (key_expansion)       0.00       2.70 f
+  u_round/round_key[18] (aes_round)        0.00       2.70 f
+  u_round/U115/S (FADDX1_RVT)              0.25       2.95 r
+  u_round/U116/SO (HADDX1_RVT)             0.15       3.10 f
+  u_round/state_out[18] (aes_round)        0.00       3.10 f
+  U1253/Y (NAND2X0_RVT)                    0.07       3.17 r
+  U1254/Y (NAND3X0_RVT)                    0.08       3.25 f
+  state_reg[18]/D (DFFX1_RVT)              0.01       3.26 f
+  data arrival time                                   3.26
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  state_reg[18]/CLK (DFFX1_RVT)            0.00      10.00 r
+  library setup time                      -0.10       9.90
+  data required time                                  9.90
+  -----------------------------------------------------------
+  data required time                                  9.90
+  data arrival time                                  -3.26
+  -----------------------------------------------------------
+  slack (MET)                                         6.63
+
+
+1

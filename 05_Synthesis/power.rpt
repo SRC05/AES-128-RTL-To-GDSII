@@ -1,0 +1,64 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : aes_top
+Version: W-2024.09-SP1
+Date   : Wed Nov 25 17:08:13 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /home/lab/AES_Project/lib/saed32rvt_tt0p78vn40c.db)
+
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+aes_top                35000             saed32rvt_tt0p78vn40c
+key_expansion          8000              saed32rvt_tt0p78vn40c
+aes_round              16000             saed32rvt_tt0p78vn40c
+final_round            16000             saed32rvt_tt0p78vn40c
+sub_word               8000              saed32rvt_tt0p78vn40c
+sub_bytes_1            16000             saed32rvt_tt0p78vn40c
+sub_bytes_0            16000             saed32rvt_tt0p78vn40c
+
+
+Global Operating Voltage = 0.78 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 248.2018 uW   (80%)
+  Net Switching Power  =  61.1674 uW   (20%)
+                         ---------
+Total Dynamic Power    = 309.3692 uW  (100%)
+
+Cell Leakage Power     =  44.5529 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network    141.2713            0.0000            0.0000          141.2713  (  39.92%)  i
+register          10.8990            6.4152        7.7311e+06           25.0454  (   7.08%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational     96.0314           54.7522        3.6822e+07          187.6055  (  53.01%)
+--------------------------------------------------------------------------------------------------
+Total            248.2018 uW        61.1673 uW     4.4553e+07 pW       353.9221 uW
+1
